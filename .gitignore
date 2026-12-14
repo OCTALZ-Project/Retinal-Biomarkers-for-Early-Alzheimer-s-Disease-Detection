@@ -1,0 +1,12 @@
+# Outputs and participant-level data are never committed
+results/
+results_*/
+*.csv
+*.npz
+*.xlsx
+*.pdf
+*.png
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
