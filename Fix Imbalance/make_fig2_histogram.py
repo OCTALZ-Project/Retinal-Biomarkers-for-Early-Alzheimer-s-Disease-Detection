@@ -11,7 +11,7 @@ is easy to find and re-run on its own.
 
 Run:  python make_fig2_histogram.py        (from the "Fix Imbalance" folder)
 
-Style is Springer/GeroScience-compliant: Arial embedded as Type-42 TrueType,
+Publication figure style: Arial embedded as Type-42 TrueType,
 no Type-3, NORMAL-weight axis labels.
 """
 
